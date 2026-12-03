@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Body Scent — น้ำหอมฉีดตัวและโรลออน</title>
+  <meta name="description" content="Body Scent เติมเสน่ห์ให้ทุกอารมณ์ในแบบที่เป็นคุณ ด้วยกลิ่นหอมที่ออกแบบมาเพื่ออยู่เคียงข้างในทุกจังหวะของวัน">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* หน้าแรกเท่านั้น: ให้ header ลอยบน hero เพื่อให้ hero เต็มจอพอดี */
+    .site-header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 2;
+      background: transparent;
+      border-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav class="nav">
+        <a href="index.html" aria-current="page">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <h1>เติมเสน่ห์ให้ทุกอารมณ์ในแบบที่เป็นคุณ<br>ด้วยกลิ่นหอมที่ออกแบบมาเพื่ออยู่เคียงข้างในทุกจังหวะของวัน</h1>
+        <hr class="rule">
+        <a class="btn" href="product.html">ดูสินค้าทั้งหมด</a>
+      </div>
+    </section>
+
+    <!-- 4 Moods -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>เลือกกลิ่นตามอารมณ์ของคุณ</h2>
+          <hr class="rule">
+          <p>แต่ละกลิ่นออกแบบมาให้เข้ากับความรู้สึกที่ต่างกัน เลือกอารมณ์ที่ใช่ แล้วดูสินค้าในกลุ่มนั้น</p>
+        </div>
+
+        <div class="mood-grid">
+          <a class="mood-card" data-mood="fresh" href="product.html?mood=fresh">
+            <h3>Fresh</h3>
+            <p>กลิ่นหอมโปร่งสบายที่ช่วยปลุกพลังความตื่นตัว เหมือนได้สูดอากาศบริสุทธิ์ยามเช้า</p>
+          </a>
+
+          <a class="mood-card" data-mood="sweet" href="product.html?mood=sweet">
+            <h3>Sweet</h3>
+            <p>ความหอมหวานที่แผ่วเบาและอ่อนโยน ชวนให้นึกถึงความอบอุ่นที่แสนสบายใจ</p>
+          </a>
+
+          <a class="mood-card" data-mood="confident" href="product.html?mood=confident">
+            <h3>Confident</h3>
+            <p>กลิ่นหอมที่สะท้อนความนิ่ง สะอาด และดูดีมีระดับ เสริมบุคลิกให้ดูน่าเชื่อถือ</p>
+          </a>
+
+          <a class="mood-card" data-mood="romance" href="product.html?mood=romance">
+            <h3>Romance</h3>
+            <p>เสน่ห์ความหอมหวานที่ลุ่มลึก อบอุ่น และชวนให้หลงใหลในทุกช่วงเวลาพิเศษ</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Body Scent</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
